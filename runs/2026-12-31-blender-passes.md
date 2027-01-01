@@ -14,7 +14,7 @@ standing rule from the dry run: hemmingway never sees tables or code. polish pro
 ## experiments, same cost copy
 
 - B (strands agent, no tools, 1.5, seed 7): table structure intact, but cell wording drifted, links rewritten to relative, first person back. tools were not the sole poison.
-- A (numbered prose-only segments, 1.5): mechanically clean, but the model condensed three lines and deleted every number. dangerous. never use 1.5 on dense prose.
+- A (numbered prose-only segments, 1.5): mechanically clean, but the model condensed three lines and deleted every number. correction: not a ban. 1.5 is a voice model that was graded here against a fidelity rubric, which was the wrong test. scope it to voice and flow on prose-light sections; keep it off evidence-dense sections.
 - A with hemmingway-1: every number kept, table intact, no voice drift. vehicle found.
 
 ## loop 1, hemmingway-1 segmented, all five sections
