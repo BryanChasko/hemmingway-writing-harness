@@ -10,3 +10,16 @@ estimates from token sizes unless a call printed its line.
 - dry run, cost section copy through scripts/strands-polish-section.py (agent plus gates tool, reasoning low, seed 7): DESTRUCTIVE. table split cell-per-line, capture date dropped, first person inserted, curly quotes back. copy only, originals untouched. about $0.01 estimated.
 
 standing rule from the dry run: hemmingway never sees tables or code. polish prose segments only, reattach evidence after, diff before keeping.
+
+## experiments, same cost copy
+
+- B (strands agent, no tools, 1.5, seed 7): table structure intact, but cell wording drifted, links rewritten to relative, first person back. tools were not the sole poison.
+- A (numbered prose-only segments, 1.5): mechanically clean, but the model condensed three lines and deleted every number. dangerous. never use 1.5 on dense prose.
+- A with hemmingway-1: every number kept, table intact, no voice drift. vehicle found.
+
+## loop 1, hemmingway-1 segmented, all five sections
+
+- opening, batch, desk-mcp, jobs: zero number drops across all four, gates clean on three, one introduced `easily` fixed by hand.
+- cost: one introduced orphan lead, rejoined by hand.
+- assembly rebuilt at 3991 words, gates exit 0, cost table intact. loops 2 and 3 banked unused: no findings remain, further passes add drift risk only.
+- total day spend estimated under $0.20 against the $5 prepaid key.
